@@ -1,53 +1,41 @@
 {
- "updated": "2026-12-03 06:04",
+ "updated": "2026-12-04 14:13",
  "auctions": [
   {
    "type": "Bill",
-   "term": "4-Week",
-   "date": "",
-   "amount": "100000000000"
-  },
-  {
-   "type": "Bill",
-   "term": "8-Week",
+   "term": "13-Week",
    "date": "",
    "amount": "95000000000"
   },
   {
    "type": "Bill",
-   "term": "13-Week",
-   "date": "",
-   "amount": ""
-  },
-  {
-   "type": "Bill",
    "term": "26-Week",
    "date": "",
-   "amount": ""
+   "amount": "82000000000"
   },
   {
    "type": "Note",
    "term": "3-Year",
    "date": "",
-   "amount": ""
+   "amount": "58000000000"
   },
   {
    "type": "Bill",
    "term": "6-Week",
    "date": "",
-   "amount": ""
+   "amount": "90000000000"
   },
   {
    "type": "Note",
    "term": "9-Year 11-Month",
    "date": "",
-   "amount": ""
+   "amount": "39000000000"
   },
   {
    "type": "Bond",
    "term": "29-Year 11-Month",
    "date": "",
-   "amount": ""
+   "amount": "22000000000"
   }
  ],
  "cot": {

@@ -1,5 +1,51 @@
 [
  {
+  "id": "9ce71f6d2b178f447a052cd86ba518b5",
+  "time": "18:39",
+  "ts": 1796495970646,
+  "title": "AI is changing the labor market — even if it’s not killing jobs",
+  "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 2,
+  "summary": "التقرير كيبين بلي الذكاء الاصطناعي ما دمرش الوظائف فميريكان وإنما كيعاود يشكل طريقة الخدمة والتوظيف. هاد المعطى كيشير لاستقرار سوق الشغل وارتفاع محتمل فالإنتاجية بدون صدمات بطالة، الشي اللي كيعطي دفعة إيجابية خفيفة للأسهم.",
+  "confidence": 60,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 1,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "up",
+    "strength": 1,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
+  "id": "81da0b6ad61a2ad899f6ae94ca86684b",
+  "time": "18:39",
+  "ts": 1796495970646,
+  "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+  "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 2,
+  "summary": "هاد المقال كايهضر على استراتيجية الاستثمار فشركات البنية التحتية ديال الذكاء الاصطناعي بحال TSMC والروبوتيك باش يتفاداو التقلبات. التأثير الماكرو كيبقى ضعيف حينت مجرد نصائح وتوصيات فردية، ولكن كيعكس استمرار التدفقات لقطاع التكنولوجيا.",
+  "confidence": 50,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "up",
+    "strength": 1,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "3d8c92b4d30e58650e01b879244ece10",
   "time": "09:33",
   "ts": 1796463233610,
@@ -1086,58 +1132,6 @@
   "importance": 3,
   "summary": "كاينين ثغرات فمحاولات واشنطن لمنع وصول الصين للرقائق المتطورة ديال إنفيديا عبر خدمات السحابة. هاد الجدل كيهدد بتشديد العقوبات والقيود التجارية، هادشي اللي يقدر يضغط على قطاع أشباه الموصلات ومؤشرات الأسهم التكنولوجية.",
   "confidence": 70,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 2,
-    "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "cfedffc71c8eac6f1279235ccbd16e6e",
-  "time": "14:04",
-  "ts": 1793455492951,
-  "title": "The stock market’s front-runners stumbled in October. Here’s where the smart money is moving now.",
-  "link": "https://www.marketwatch.com/story/the-stock-markets-front-runners-stumbled-in-october-heres-where-the-smart-money-is-moving-now-f901472a?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "الأسهم القيادية الأمريكية تعثرات فـ أكتوبر بسباب الخوف من تراجع التدفقات النقدية وارتفاع تكاليف الاقتراض اللي ضرات طفرة الذكاء الاصطناعي. خروج الفلوس الذكية من التكنولوجيا كيزيد الضغط على المؤشرات الرئيسية وكيطلع من حدة التقلبات فالسوق.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "aaca08bea46048a4c0a98898449d5550",
-  "time": "14:04",
-  "ts": 1793455492951,
-  "title": "Google taught the world how to search. Now it faces a revolution it can’t afford to lose.",
-  "link": "https://www.marketwatch.com/story/google-taught-the-world-how-to-search-now-it-faces-a-revolution-it-cant-afford-to-lose-b7a01394?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "غوغل كتواجه تحدي كبير مع إدماج الذكاء الاصطناعي فمحرك البحث ديالها، والشكوك كاينة واش هادشي غادي ينقذ أرباحها ولا يدمر نموذج خدمتها القديم. هاد الضبابية على مداخيل الإعلانات كتقدر تأثر سلبا على قطاع التكنولوجيا القيادي ومؤشر ناسداك.",
-  "confidence": 65,
   "impacts": [
    {
     "asset": "NQ",

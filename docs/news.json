@@ -1,5 +1,69 @@
 [
  {
+  "id": "3d8c92b4d30e58650e01b879244ece10",
+  "time": "09:33",
+  "ts": 1796463233610,
+  "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+  "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 3,
+  "summary": "تقرير كيشير بلي سياسات الهجرة المتشددة ديال ترامب تقدر تنقص نمو الاقتصاد الأمريكي بـ 0.2 نقطة مئوية بسباب نقص اليد العاملة وتراجع الاستهلاك. هاد التوقعات السلبية للنمو كتقدر تضغط على مؤشرات الأسهم وتخفض عوائد السندات على المدى المتوسط.",
+  "confidence": 60,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 2,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 2,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 1,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
+  "id": "9d7480caf6a9e926fabc1a6b7f6cb9c5",
+  "time": "09:33",
+  "ts": 1796463233610,
+  "title": "Private companies added 76,000 jobs in November, close to expectations",
+  "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 3,
+  "summary": "تقرير ADP للقطاع الخاص زاد 76 ألف وظيفة فـ نونبر وجا قريب للتوقعات، الشي اللي كيبين بلي سوق الشغل الأمريكي كيعرف تراجع نسبي ومتحكم فيه. هاد الهدوء كيدعم سيناريو خفض الفائدة من طرف الفيدرالي، وكينعكس سلباً على عوائد السندات والدولار، بينما كيعطي دفعة للذهب.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "5e53c2f9ffee2df813b273c4707306d5",
   "time": "01:13",
   "ts": 1796433216250,
@@ -1080,64 +1144,6 @@
     "direction": "down",
     "strength": 2,
     "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "8aef1dc3c8bea7e0877e152a7ab264d2",
-  "time": "00:01",
-  "ts": 1793404864326,
-  "title": "Has the tech bubble burst? Why the Nasdaq’s rough ride looks eerily like 2000.",
-  "link": "https://www.marketwatch.com/story/has-the-tech-bubble-burst-why-the-nasdaqs-rough-ride-looks-eerily-like-2000-5bcefcb2?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "هاد التقرير كيشير بلي الهبوط القوي ديال مؤشر الناسداك كيشبه بزاف للفرقعة ديال فقاعة دوت كوم فعام 2000. هاد التخوفات كتخلق ضغط بيعي كبير على أسهم قطاع التكنولوجيا وكتزيد من قلق المستثمرين. النتيجة هي تراجع مؤشرات الأسهم وارتفاع مؤشر الخوف والتقلبات فالسوق.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "GC",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "e9027e791a16684ef7a16846555dc918",
-  "time": "23:03",
-  "ts": 1793401419890,
-  "title": "Why gold plunged to its lowest price in a year despite renewed Iran jitters",
-  "link": "https://www.marketwatch.com/story/why-gold-plunged-to-its-lowest-price-in-a-year-despite-renewed-iran-jitters-365be0e2?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "سعر الذهب هبط لأدنى مستوى فظرف عام واخا كاينين مخاوف وتوترات جيوسياسية متجددة مع إيران مورا الانتخابات الأمريكية. هاد التراجع كيبين بلي الضغط البيعي وقوة الدولار تغلبو على طلب الملاذ الآمن، الشي اللي كيخلي النظرة سلبية على المعدن الأصفر على المدى القريب.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "GC",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
    }
   ]
  }

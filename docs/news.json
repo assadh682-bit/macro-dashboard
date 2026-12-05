@@ -1,5 +1,69 @@
 [
  {
+  "id": "5e53c2f9ffee2df813b273c4707306d5",
+  "time": "01:13",
+  "ts": 1796433216250,
+  "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+  "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 2,
+  "summary": "ترامب كشف على مكالمة مع كيفين وارش المرشح لقيادة الفيدرالي باش يناقشو الاقتصاد وسوق الشغل قبل اجتماع الفائدة. هاد التصريحات كتخلق شوية ديال الضبابية السياسية حول استقلالية الفيدرالي وكتزيد التذبذب فالأسواق.",
+  "confidence": 55,
+  "impacts": [
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "DXY",
+    "direction": "neutral",
+    "strength": 1,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "2077a4acd55e8213e17060f44474c0d4",
+  "time": "01:13",
+  "ts": 1796433215905,
+  "title": "The big November jobs report will be released Friday. Here's what to expect",
+  "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 4,
+  "summary": "توقعات تقرير الوظائف لشهر نونبر كتشير لتباطؤ واضح بـ 86 ألف وظيفة مقارنة مع 165 ألف فالشهر السابق. هاد التباطؤ إلا ثبت كيزيد الضغط على الفيدرالي باش يخفض الفائدة، الشي لي كيضعف الدولار وعوائد السندات ويدعم الذهب.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 2,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
   "id": "b5e9473b636b3a817d606a7cfa3098bb",
   "time": "18:16",
   "ts": 1796408161295,
@@ -1073,52 +1137,6 @@
     "asset": "GC",
     "direction": "down",
     "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "a96d7dffcf97551486f39f866aeda354",
-  "time": "10:41",
-  "ts": 1793356861559,
-  "title": "Here’s the math on Amazon CEO’s claim to be on path to two trillion-dollar revenue businesses",
-  "link": "https://www.marketwatch.com/story/heres-the-math-on-amazon-ceos-claim-to-be-on-path-to-two-trillion-dollar-revenue-businesses-34d648e8?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "المدير التنفيذي ديال أمازون صرح بلي الشركة غادية فمسار باش تحقق إيرادات خيالية كتوصل لتريليون دولار فجوج قطاعات. هاد النظرة المتفائلة كتعزز معنويات المستثمرين فشركات التكنولوجيا الكبرى. هادشي يقدر يعطي دفعة إيجابية خفيفة لمؤشر الناسداك وإس آند بي 500.",
-  "confidence": 70,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "up",
-    "strength": 1,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "dd3b80ce68305ce78050eba9d5105798",
-  "time": "23:28",
-  "ts": 1793316505165,
-  "title": "Why Intel’s stock is sinking toward its worst drop in two years",
-  "link": "https://www.marketwatch.com/story/why-intels-stock-is-sinking-toward-its-worst-drop-in-two-years-492d71a7?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "أسهم شركة إنتل كتعرف هبوط كبير بسباب تراجع مبيعات البيسيات وضعف ميزانيات الشركات الموجهة للتكنولوجيا. هاد التراجع كيأثر سلباً على معنويات قطاع أشباه الموصلات وكيضغط بالأساس على مؤشر الناسداك.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 2,
     "duration": "daily"
    }
   ]

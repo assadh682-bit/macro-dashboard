@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-05 02:57",
+ "updated": "2026-12-07 18:13",
  "auctions": [
-  {
-   "type": "Bill",
-   "term": "13-Week",
-   "date": "",
-   "amount": "95000000000"
-  },
-  {
-   "type": "Bill",
-   "term": "26-Week",
-   "date": "",
-   "amount": "82000000000"
-  },
-  {
-   "type": "Note",
-   "term": "3-Year",
-   "date": "",
-   "amount": "58000000000"
-  },
   {
    "type": "Bill",
    "term": "6-Week",
@@ -92,22 +74,52 @@
  },
  "calendar": [
   {
-   "ts": 1796391000000,
-   "title": "Average Hourly Earnings m/m",
-   "forecast": "0.3%",
+   "ts": 1796842800000,
+   "title": "Federal Funds Rate",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "ts": 1796842800000,
+   "title": "FOMC Economic Projections",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796842800000,
+   "title": "FOMC Statement",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796844600000,
+   "title": "FOMC Press Conference",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796909400000,
+   "title": "Core CPI m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "ts": 1796909400000,
+   "title": "Core CPI y/y",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "ts": 1796909400000,
+   "title": "CPI m/m",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "ts": 1796391000000,
-   "title": "Non-Farm Employment Change",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "ts": 1796391000000,
-   "title": "Unemployment Rate",
-   "forecast": "4.1%",
-   "previous": "4.1%"
+   "ts": 1796909400000,
+   "title": "CPI y/y",
+   "forecast": "3.7%",
+   "previous": "3.7%"
   }
  ]
 }

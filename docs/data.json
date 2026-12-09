@@ -1,23 +1,11 @@
 {
- "updated": "2026-12-08 17:33",
+ "updated": "2026-12-09 19:51",
  "auctions": [
-  {
-   "type": "Note",
-   "term": "9-Year 11-Month",
-   "date": "",
-   "amount": "39000000000"
-  },
   {
    "type": "Bond",
    "term": "29-Year 11-Month",
    "date": "",
    "amount": "22000000000"
-  },
-  {
-   "type": "Bill",
-   "term": "17-Week",
-   "date": "",
-   "amount": "75000000000"
   },
   {
    "type": "Bill",

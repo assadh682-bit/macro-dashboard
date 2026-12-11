@@ -1,5 +1,153 @@
 [
  {
+  "id": "bd3eaa0d8995d7b64583a228c9bd45bf",
+  "time": "01:08",
+  "ts": 1796951339499,
+  "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+  "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 4,
+  "summary": "تراجع أسعار المستهلكين فـنوفمبر بنسبة 0.1% شهريا كيشير لتباطؤ نسبي فالضغوط التضخمية وخا المعدل السنوي باقي فـ3.7%. هاد التراجع كيخفف الضغط على الفيدرالي باش يرفع الفائدة، الشي لي كيساعد الأسهم والذهب ويضغط سلبيا على الدولار وعوائد السندات.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "d1c5e95ec39d74f6937280035ee8bd22",
+  "time": "01:08",
+  "ts": 1796951339499,
+  "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+  "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 3,
+  "summary": "العجز فالميزانية الأمريكية قفز بـ28% بسباب كلفة خدمة الدين لي ولات تقيلة على الخزينة. ارتفاع العجز كيعني إصدار المزيد من السندات، الشي لي كيدفع عوائد السندات للارتفاع. فهاد الوقت كيزيد الإقبال على الذهب كتحوط ضد المشاكل المالية للدولة.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
+  "id": "0d11abd5db68119db2db269849c27a55",
+  "time": "01:08",
+  "ts": 1796951339198,
+  "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+  "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "التشديد النقدي للفيدرالي بدا كيخنق ديون قطاع الذكاء الاصطناعي وتسبب فأسوأ نهار لوول ستريت فشهور. تراجع شهية المخاطرة كيضغط مباشرة على أسهم التكنولوجيا ومؤشرات السوق. فهاد البيئة كيرتفع مؤشر الخوف وكتطيح الأسهم الحساسة للفائدة.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 4,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 4,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "068378a288bf284f82857cea591bba3f",
+  "time": "01:08",
+  "ts": 1796951339198,
+  "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+  "source": "FRB: Press Release - All Releases",
+  "relevant": true,
+  "importance": 5,
+  "summary": "نشر التوقعات الاقتصادية للفيدرالي (مخطط النقط والنمو والتضخم) كيعطي رؤية لمسار الفائدة فالمستقبل. غياب الأرقام المحددة فهاد الملخص كينقص التيقن من الاتجاه الصريح. ولكن التوقعات عادة كتحرك عوائد السندات والدولار بقوة.",
+  "confidence": 60,
+  "impacts": [
+   {
+    "asset": "US10Y",
+    "direction": "neutral",
+    "strength": 4,
+    "duration": "daily"
+   },
+   {
+    "asset": "DXY",
+    "direction": "neutral",
+    "strength": 4,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "9ceda2ac6c7d049e201760fa54a58dda",
+  "time": "01:08",
+  "ts": 1796951338725,
+  "title": "Federal Reserve issues FOMC statement",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "source": "FRB: Press Release - All Releases",
+  "relevant": true,
+  "importance": 5,
+  "summary": "الفيدرالي خرج البيان ديال اجتماع الفائدة لي هو حدث محوري كايحدد اتجاه السياسة النقدية. بما أن التفاصيل وأرقام القرار ما مذكوراش فالعنوان، صعيب نجزمو بالاتجاه، ولكن التقلبات كترتفع مباشرة. هاد الشي كيخلي مؤشر الخوف يتحرك وترقب كبير فالسوق.",
+  "confidence": 60,
+  "impacts": [
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 4,
+    "duration": "instant"
+   },
+   {
+    "asset": "DXY",
+    "direction": "neutral",
+    "strength": 3,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "9ce71f6d2b178f447a052cd86ba518b5",
   "time": "18:39",
   "ts": 1796495970646,
@@ -1019,124 +1167,6 @@
     "asset": "ES",
     "direction": "down",
     "strength": 3,
-    "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "e87a5611ab4069463df6f2776973f41d",
-  "time": "16:22",
-  "ts": 1793809358552,
-  "title": "Midterm elections deliver a ‘blue wave.’ The stock market sees green.",
-  "link": "https://www.marketwatch.com/story/midterm-elections-deliver-a-blue-wave-the-stock-market-sees-green-5900a779?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "الأسواق تفاعلات بإيجابية مع نتائج الانتخابات ووضوح الرؤية السياسية والصفقات فمجال الذكاء الاصطناعي. هاد التفاؤل كايعطي دفعة قوية لمؤشرات الأسهم الأمريكية بحال إس آند بي وناسداك.",
-  "confidence": 65,
-  "impacts": [
-   {
-    "asset": "ES",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "NQ",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "17a2243b656881ae70430fa2edcabe54",
-  "time": "16:22",
-  "ts": 1793809358552,
-  "title": "Micron and other chip stocks slip as election results strike at the core of data-center optimism",
-  "link": "https://www.marketwatch.com/story/micron-and-other-chip-stocks-slip-as-election-results-strike-at-the-core-of-data-center-optimism-b55d19b3?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "أسهم الرقائق الإلكترونية والذكاء الاصطناعي تراجعات بسباب مخاوف سياسية متعلقة بمستقبل مراكز البيانات بعد نتائج الانتخابات. هاد التراجع كايأثر بشكل سلبي ومباشر على مؤشر ناسداك لقطاع التكنولوجيا.",
-  "confidence": 70,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "672f8452954aaade1964842f837de566",
-  "time": "16:22",
-  "ts": 1793809358552,
-  "title": "The U.S. economy is barreling ahead — but there’s one big problem",
-  "link": "https://www.marketwatch.com/story/the-u-s-economy-is-barreling-ahead-but-theres-one-big-problem-6d62e3b3?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "الاقتصاد الأمريكي كايسجل نمو قوي ولكن التضخم باقي شاد راسو ومقلق الشركات. هاد الشي كايعني بلي الفيدرالي يقدر يخلي الفائدة طالعة لمدة أطول، الشي اللي كايدعم عوائد السندات والدولار وكيضغط على الأسهم.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "US10Y",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "DXY",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "01bdacb739fff342fa01ee0cce74968c",
-  "time": "01:54",
-  "ts": 1793670864183,
-  "title": "Here’s why Palantir’s stock is down despite a ‘bombastic’ quarter",
-  "link": "https://www.marketwatch.com/story/heres-why-palantirs-stock-is-down-despite-a-bombastic-quarter-42c9fdb8?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "أسهم بالانتير تراجعات وخا حققات أرباح قوية بسباب تباطؤ نمو العقود التجارية فميريكان. هاد التراجع كيقدر يدير ضغط طفيف على معنويات المستثمرين فأسهم التكنولوجيا والذكاء الاصطناعي. هاد الشي عندو تأثير محدود وسلبي على مؤشر النازداك.",
-  "confidence": 60,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 1,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "95af5baf9e948fa27b7a272176479e4d",
-  "time": "14:04",
-  "ts": 1793455493420,
-  "title": "Nvidia’s Megaspeed ties show potential blind spots in the U.S. effort to block China from accessing advanced chips",
-  "link": "https://www.marketwatch.com/story/nvidias-megaspeed-ties-show-potential-blind-spots-in-the-u-s-effort-to-block-china-from-accessing-advanced-chips-e75d541a?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "كاينين ثغرات فمحاولات واشنطن لمنع وصول الصين للرقائق المتطورة ديال إنفيديا عبر خدمات السحابة. هاد الجدل كيهدد بتشديد العقوبات والقيود التجارية، هادشي اللي يقدر يضغط على قطاع أشباه الموصلات ومؤشرات الأسهم التكنولوجية.",
-  "confidence": 70,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 2,
     "duration": "weekly"
    }
   ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 21:51",
+ "updated": "2026-12-11 22:45",
  "auctions": [
   {
    "type": "Bill",
@@ -18,22 +18,76 @@
    "term": "6-Week",
    "date": "",
    "amount": "90000000000"
+  },
+  {
+   "type": "Bill",
+   "term": "17-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "4-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "8-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "13-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "26-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "52-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "6-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bond",
+   "term": "19-Year 11-Month",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Note",
+   "term": "1-Year 10-Month",
+   "date": "",
+   "amount": ""
   }
  ],
  "cot": {
   "GC": {
-   "date": "2026-12-01",
-   "long": 120824,
-   "short": 28530,
-   "net": 92294,
-   "change": -9117
+   "date": "2026-12-08",
+   "long": 124338,
+   "short": 25487,
+   "net": 98851,
+   "change": 6557
   },
   "SIL": {
-   "date": "2026-12-01",
-   "long": 16514,
-   "short": 17651,
-   "net": -1137,
-   "change": -222
+   "date": "2026-12-08",
+   "long": 15667,
+   "short": 19067,
+   "net": -3400,
+   "change": -2263
   }
  },
  "calendar": [

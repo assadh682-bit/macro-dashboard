@@ -1,5 +1,95 @@
 [
  {
+  "id": "7002bc382a6a1f93dfecebc1c91bf2d3",
+  "time": "16:55",
+  "ts": 1797008108166,
+  "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+  "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 3,
+  "summary": "تباطؤ نمو مبيعات التجزئة لأدنى مستوى فـ 18 شهر كيعكس تراجع فاستهلاك الأسر الأمريكية. هاد التباطؤ كيزيد التوقعات بخفض الفائدة من الفيدرالي، الشي اللي كيضغط على عوائد السندات والدولار وكيدعم الذهب.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "DXY",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "439d8e43de9371513c6b96a40a9c7896",
+  "time": "16:55",
+  "ts": 1797008108166,
+  "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+  "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 2,
+  "summary": "تفادي الإغلاق الحكومي كينقص من القلق والضبابية فالسوق على المدى القريب، واخا كاينين معارك ميزانية مقبلة. هاد التطور كيهدئ مؤشر الخوف ويعطي استقرار للأسهم.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "VIX",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 1,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "ae5c63a1fc3905adfc889227b53bc6fe",
+  "time": "16:55",
+  "ts": 1797008107503,
+  "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+  "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "تراجع حدة التوترات الجيوسياسية واحتمال نهاية الحرب مع إيران هبط أسعار البترول بشكل كبير. هادشي كينقص من الضغوط التضخمية وكيقلل الطلب على الذهب كملاذ آمن، وفنفس الوقت كيعطي دفعة للأسهم والشهية للمخاطرة.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "GC",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "VIX",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "bd3eaa0d8995d7b64583a228c9bd45bf",
   "time": "01:08",
   "ts": 1796951339499,
@@ -1090,84 +1180,6 @@
     "direction": "up",
     "strength": 2,
     "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "8a675b10f8ff4b483ad5f9a934bf475f",
-  "time": "16:22",
-  "ts": 1793809359317,
-  "title": "Euro zone inflation hits 4% for first time in three years as interest rate hike looms",
-  "link": "https://www.cnbc.com/2026/11/04/euro-zone-cpi-inflation-october-ecb-rate-hike.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 3,
-  "summary": "التضخم فمنطقة الأورو وصل لـ 4% مدفوع بارتفاع الطاقة، مع توقعات برفع الفائدة من البنك المركزي الأوروبي. هاد الأمر كايعطي قوة لليورو وممكن يضغط سلباً على مؤشر الدولار.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "DXY",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "8c5054934c6ac8ca43f9f416f76fb51e",
-  "time": "16:22",
-  "ts": 1793809359317,
-  "title": "Private companies added 86,000 jobs in October, slightly higher than expected, ADP says",
-  "link": "https://www.cnbc.com/2026/11/04/private-companies-added-86000-jobs-in-october-slightly-higher-than-expected-adp-says.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 2,
-  "summary": "تقرير الوظائف الخاص ADP ورا زيادة خفيفة كتر من المتوقع بـ 86 ألف وظيفة. الاستقرار النسبي فسوق العمل كايدعم الدولار وعوائد السندات بشكل طفيف حيت كايقلل احتمالات خفض الفائدة بسرعة.",
-  "confidence": 60,
-  "impacts": [
-   {
-    "asset": "DXY",
-    "direction": "up",
-    "strength": 1,
-    "duration": "daily"
-   },
-   {
-    "asset": "US10Y",
-    "direction": "up",
-    "strength": 1,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "0ecc5ca650f272007ed7f1c40e2a695e",
-  "time": "16:22",
-  "ts": 1793809358552,
-  "title": "Analysis: The Democrats have one chance to extract concessions from Trump. Markets will hate it",
-  "link": "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 4,
-  "summary": "خلاف سياسي مرتقب على سقف الدين كايزيد من خطر التخلف عن السداد والاضطراب فالأسواق المالية. هاد التوتر كايطلع مؤشر الخوف ويدفع المستثمرين للدهب كملاذ آمن مع هبوط الأسهم.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "GC",
-    "direction": "up",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
    }
   ]
  }

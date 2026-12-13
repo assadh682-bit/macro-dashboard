@@ -1,5 +1,93 @@
 [
  {
+  "id": "c50d2f20a417355c184beaf9fbe93335",
+  "time": "00:54",
+  "ts": 1797123295448,
+  "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+  "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 4,
+  "summary": "الضغوط السياسية من ترامب كتصطدم مع توقعات السوق برفع الفيدرالي للفائدة باش يحارب التضخم. رفع الفائدة كيخدم الدولار DXY وعوائد السندات US10Y، بينما كيتقل على مؤشرات الأسهم NQ وES.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "836af3b8957939f82d3471152ef1b562",
+  "time": "00:54",
+  "ts": 1797123294951,
+  "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "الحرب وتأثيرها على تضخم أسعار الطاقة والمعيشة كتزيد الضغط على الفيدرالي باش يرفع أو يثبت الفائدة فمستويات عالية. هاد التوترات كتدعم الذهب ومؤشر الخوف VIX بسبب الطلب على الملاذات الآمنة، وكتضغط سلبا على مؤشرات الأسهم.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "b30c4edd07b35e6269d66782e8fd37b4",
   "time": "08:37",
   "ts": 1797064653211,
@@ -1109,70 +1197,6 @@
     "asset": "GC",
     "direction": "up",
     "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "73ee60ebd4579d9a299ecbf1760b482a",
-  "time": "01:48",
-  "ts": 1794448128345,
-  "title": "Falling oil prices are no longer enough to bring down borrowing costs in the world’s most important bond market",
-  "link": "https://www.marketwatch.com/story/falling-oil-prices-are-no-longer-enough-to-bring-down-borrowing-costs-in-the-worlds-most-important-bond-market-3176d25a?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "تراجع أسعار البترول ما بقاش قادر يهبط عوائد سندات الخزانة، حيت التضخم ولا متجذر فقطاعات خرى بلا الطاقة. هاد فك الارتباط كيدل على بقاء أسعار الفائدة مرتفعة، الشي اللي كيدعم عوائد السندات والدولار.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "US10Y",
-    "direction": "up",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "DXY",
-    "direction": "up",
-    "strength": 2,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 2,
-    "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "4b0352e87264792b0362b44b5eeb726d",
-  "time": "01:48",
-  "ts": 1794448127690,
-  "title": "Nasdaq futures fall as Nvidia sinks 8% after hours on report board may oust Huang",
-  "link": "https://www.marketwatch.com/story/nasdaq-futures-fall-as-nvidia-sinks-8-after-hours-on-report-board-may-oust-huang-e99b898d?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "أسهم إنفيديا هبطات بـ 8% فالتداولات اللاحقة بسباب إشاعات على إقالة الرئيس التنفيذي، الشي اللي جر معاه عقود الناسداك وقطاع الرقائق كلو. هاد الهبوط الحاد فشركة قيادية غادي يضغط بقوة على مؤشرات الأسهم ويزيد من حدة التوتر فالسوق.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 4,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 3,
     "duration": "daily"
    }
   ]

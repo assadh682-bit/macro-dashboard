@@ -1,5 +1,43 @@
 [
  {
+  "id": "a098a1fdbfba710f686ccc4454c26e2f",
+  "time": "14:10",
+  "ts": 1797171032362,
+  "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+  "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "الأسواق متخوفة بزاف من السياسة التشددية ديال الفيدرالي اللي بدات كتخنق النمو الاقتصادي الأمريكي، ومؤشرات كتاكد بلي هاد التباطؤ بدا كيبان فعليا. هاد التخوف من الركود كيزيد الضغط السلبي على مؤشرات الأسهم وكيرفع درجة القلق فالسوق.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
   "id": "c50d2f20a417355c184beaf9fbe93335",
   "time": "00:54",
   "ts": 1797123295448,
@@ -1158,44 +1196,6 @@
    {
     "asset": "ES",
     "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "b635812ec7f5b1d36318e6f8fa0b65af",
-  "time": "19:44",
-  "ts": 1794944652670,
-  "title": "These charts show investor fears run even deeper than the stock market’s decline suggests",
-  "link": "https://www.marketwatch.com/story/these-charts-show-investor-fears-run-even-deeper-than-the-stock-markets-decline-suggests-924e2647?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "صعود الين كيدل على تراجع المستثمرين على المخاطرة وتفكيك صفقات الكاري تريد. هاد الخوف كيزيد الضغط البيعي على أسواق الأسهم وكيطلع مؤشر الفيكس مع توجه جزئي للذهب.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 4,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "GC",
-    "direction": "up",
     "strength": 2,
     "duration": "daily"
    }

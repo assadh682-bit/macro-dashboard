@@ -1,5 +1,69 @@
 [
  {
+  "id": "c1279472b3d2540527fd20052717b730",
+  "time": "05:14",
+  "ts": 1797225259638,
+  "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+  "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 3,
+  "summary": "شركة مايكرون تقدر تفوت إنفيديا فنسبة نمو الأرباح فهاد الربع مع نقص إمدادات رقائق الذاكرة والنتائج ديالها قريبة. التفاؤل على أرباح قطاع التكنولوجيا وأشباه الموصلات كيعطي دفعة إيجابية لمؤشر ناسداك ومؤشر إس آند بي.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "2dafadb08d8d58e8a3cb1753d1c5e716",
+  "time": "05:14",
+  "ts": 1797225259056,
+  "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+  "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "الفيدرالي ولا كيهضر بلهجة متشددة على إمكانية رفع الفائدة بسباب استمرار التضخم وتأثيراتو الجانبية. هاد التوجه كيعزز الدولار وعوائد السندات حيتاش السياسة النقدية غادي تزيد تزير، وفنفس الوقت كيضغط سلباً على الذهب والأسهم بحال ناسداك.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "GC",
+    "direction": "down",
+    "strength": 2,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
   "id": "a098a1fdbfba710f686ccc4454c26e2f",
   "time": "14:10",
   "ts": 1797171032362,
@@ -1146,58 +1210,6 @@
     "direction": "down",
     "strength": 3,
     "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "0e40b12db14ece031a6a60bd6d2c888e",
-  "time": "19:44",
-  "ts": 1794944653248,
-  "title": "Why Salesforce’s stock is leading S&P 500 decliners amid tech jitters",
-  "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-leading-s-p-500-decliners-amid-tech-jitters-17510caf?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "مخاوف تقنية وأعطال فشركات السوفتوير بحال سيلزفورس كتضغط على قطاع التكنولوجيا. التأثير سلبي بشكل أساسي على مؤشر النازداك ولكن التأثير الماكرو العام كيبقى محدود.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 1,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "affdd00b96d303752e2e6b50bff2c449",
-  "time": "19:44",
-  "ts": 1794944653248,
-  "title": "As stocks struggle, bonds are finally helping investors play defense again. There’s just one problem.",
-  "link": "https://www.marketwatch.com/story/as-stocks-struggle-bonds-are-finally-helping-investors-play-defense-again-theres-just-one-problem-94c8a1d8?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "السندات كترجع تلعب دور دفاعي وكتعوض خسائر الأسهم مع لجوء المستثمرين ليها كملاذ آمن. هاد الطلب كيدفع عوائد السندات للهبوط وسط ضعف مستمر فمؤشرات الأسهم.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "US10Y",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
    }
   ]
  }

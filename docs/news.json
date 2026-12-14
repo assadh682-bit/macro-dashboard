@@ -1,5 +1,69 @@
 [
  {
+  "id": "917ddd3f745596202821353ddd20557b",
+  "time": "23:09",
+  "ts": 1797289773009,
+  "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+  "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 3,
+  "summary": "أعضاء فمجلس الشيوخ الميريكاني كيطالبو بوقف تراخيص بيع رقائق الذكاء الاصطناعي ديال نڤيديا للصين وجنوب شرق آسيا. هاد التطور كيهدد مداخيل شركات أشباه الموصلات الكبرى، وهادشي كيشكل ضغط سلبي مباشر على مؤشر النازداك والأسهم التكنولوجية.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "86c3e397d7b3a44a2a3d457753bb2ed0",
+  "time": "23:09",
+  "ts": 1797289772533,
+  "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+  "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "السوق الميريكاني كيعيش موجة بيع قوية هبطات مؤشرات بحال S&P 500 و Nasdaq لمستويات حرجة مع غياب بوادر ارتداد قريب. هاد الضغط كيزيد من قلق المستثمرين وكيدفع المؤشرات للهبوط مقابل طلوع مؤشر الخوف واللجوء للذهب كملاذ آمن.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "c1279472b3d2540527fd20052717b730",
   "time": "05:14",
   "ts": 1797225259638,
@@ -1134,82 +1198,6 @@
     "direction": "down",
     "strength": 3,
     "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "1c4812ab6e17ff1a51115bdad1d91872",
-  "time": "01:04",
-  "ts": 1795136649259,
-  "title": "These were the only stocks that rose amid the stock market’s wipeout Thursday",
-  "link": "https://www.marketwatch.com/story/these-were-the-only-stocks-that-rose-amid-the-stock-markets-wipeout-thursday-1eaf32ba?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "هاد الخبر كيوضح موجة بيع قوية طاحو فيها 11 قطاع فـ S&P 500 كثر من 1%، وخا شركات الأمن السيبراني قاومات. هاد التراجع الواسع كيعكس ضغط سلبي كبير على الأسواق وخوف المستثمرين. هادشي كيهبط مؤشرات الأسهم وكيطلع مؤشر الخوف.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 4,
-    "duration": "daily"
-   },
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 4,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "a4f9f3a51fbce83de374d7b923ed51a8",
-  "time": "19:44",
-  "ts": 1794944653248,
-  "title": "St. Louis Fed's Musalem says four more rate hikes may be needed in coming months",
-  "link": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 5,
-  "summary": "تصريح متشدد بزاف من عضو الفيدرالي موسالم كيقترح رفع الفائدة 4 دالمرات فالشهور الجاية. هاد التوجه كيدعم الدولار وعوائد السندات بقوة وكيضغط سلبيا على الأسهم والذهب.",
-  "confidence": 90,
-  "impacts": [
-   {
-    "asset": "DXY",
-    "direction": "up",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "US10Y",
-    "direction": "up",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "GC",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
    }
   ]
  }

@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-12 11:16",
+ "updated": "2026-12-15 00:14",
  "auctions": [
-  {
-   "type": "Bill",
-   "term": "13-Week",
-   "date": "",
-   "amount": "95000000000"
-  },
-  {
-   "type": "Bill",
-   "term": "26-Week",
-   "date": "",
-   "amount": "82000000000"
-  },
   {
    "type": "Bill",
    "term": "6-Week",
@@ -72,6 +60,12 @@
    "term": "1-Year 10-Month",
    "date": "",
    "amount": ""
+  },
+  {
+   "type": "Note",
+   "term": "4-Year 10-Month",
+   "date": "",
+   "amount": ""
   }
  ],
  "cot": {
@@ -92,52 +86,28 @@
  },
  "calendar": [
   {
-   "ts": 1796842800000,
-   "title": "Federal Funds Rate",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "ts": 1796842800000,
-   "title": "FOMC Economic Projections",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796842800000,
-   "title": "FOMC Statement",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796844600000,
-   "title": "FOMC Press Conference",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796909400000,
-   "title": "Core CPI m/m",
+   "ts": 1797341400000,
+   "title": "Core PPI m/m",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "ts": 1796909400000,
-   "title": "Core CPI y/y",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "ts": 1796909400000,
-   "title": "CPI m/m",
+   "ts": 1797341400000,
+   "title": "PPI m/m",
    "forecast": "-0.1%",
-   "previous": "0.4%"
+   "previous": "0.3%"
   },
   {
-   "ts": 1796909400000,
-   "title": "CPI y/y",
-   "forecast": "3.7%",
-   "previous": "3.7%"
+   "ts": 1797427800000,
+   "title": "Core Retail Sales m/m",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "ts": 1797427800000,
+   "title": "Retail Sales m/m",
+   "forecast": "0.0%",
+   "previous": "0.2%"
   }
  ]
 }

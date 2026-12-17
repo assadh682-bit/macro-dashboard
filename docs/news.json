@@ -1,5 +1,117 @@
 [
  {
+  "id": "932e4d6e56e78d8d57e3a2080e6d78ad",
+  "time": "00:46",
+  "ts": 1797468379422,
+  "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+  "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 4,
+  "summary": "البنوك المركزية فـ أوروبا وبريطانيا متوقع تزيد ترفع الفائدة بـ 25 نقطة أساس بحال الفيدرالي. هاد التشديد النقدي كيقوي الأورو والباوند، الشي اللي كيضغط مباشرة بالنزول على مؤشر الدولار DXY.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "45a154ddaddd61a622bfb9f7a8e4b20b",
+  "time": "00:46",
+  "ts": 1797468379422,
+  "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+  "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 2,
+  "summary": "تقارير كتشير بلي أسهم الهاردوير بحال آبل تقدر تكون صامدة يلا وقع انهيار ففقاعة الذكاء الاصطناعي. هاد الصمود كيعطي استقرار نسبي لمؤشر NQ بفضل الوزن الثقيل لآبل فالسوق.",
+  "confidence": 60,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "neutral",
+    "strength": 1,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "d68e0f5a4d1b83461465014c621fef23",
+  "time": "00:46",
+  "ts": 1797468378953,
+  "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+  "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "مؤشر S&P 500 كيسجل خسائر متتالية لأول مرة من 1941 فهاد الفترة من العام، وهابط بحوالي 5% هاد الشهر. هاد التراجع التاريخي كيزيد من تشاؤم المستثمرين، الشي اللي كيهبط ES وكيطلع مؤشر الخوف VIX.",
+  "confidence": 90,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 4,
+    "duration": "weekly"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 4,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
+  "id": "f56cd78e7c49ac8e8764d501d1f677e8",
+  "time": "00:46",
+  "ts": 1797468378953,
+  "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+  "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 3,
+  "summary": "وول ستريت متوترة بخصوص قدرة ميكرون على الحفاظ على نمو أرباحها فالمستقبل واخا النتائج الحالية مزيانة. هاد الحذر فـ قطاع أشباه الموصلات كيقدر يجر معاه مؤشر ناسداك للهبوط المؤقت.",
+  "confidence": 70,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "a368a26cde0d021664bac2d0eb06d817",
+  "time": "00:46",
+  "ts": 1797468378953,
+  "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+  "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 2,
+  "summary": "كاين قلق من أن الشركات تنقص ميزانية سيلزفورس باش تمول مشاريع الذكاء الاصطناعي، الشي اللي كيضغط على قطاع السوفتوير. هاد التحول يقدر يأثر سلبياً وبشكل محدود على مؤشر التكنولوجيا NQ.",
+  "confidence": 65,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "917ddd3f745596202821353ddd20557b",
   "time": "23:09",
   "ts": 1797289773009,
@@ -1067,136 +1179,6 @@
     "asset": "ES",
     "direction": "down",
     "strength": 1,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "39bcced1fe96155d5235cf733c5ec4d0",
-  "time": "01:04",
-  "ts": 1795136650311,
-  "title": "Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices",
-  "link": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 2,
-  "summary": "التضخم الأساسي فاليابان وصل لأعلى مستوى هاد العام بسباب انتهاء دعم الطاقة، وخا جا قل من التوقعات شوية. ارتفاع التضخم كيزيد التوقعات بأن بنك اليابان غادي يرفع الفائدة، الشي اللي كيقوي الين. هاد التحرك كيدير ضغط طفيف هبوطي على مؤشر الدولار.",
-  "confidence": 65,
-  "impacts": [
-   {
-    "asset": "DXY",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "83ff3513b9f07a0fecbade15705cd464",
-  "time": "01:04",
-  "ts": 1795136650311,
-  "title": "Why Micron, Broadcom and other AI stocks gave up their gains Thursday",
-  "link": "https://www.marketwatch.com/story/why-micron-intel-and-other-ai-stocks-are-getting-a-lift-on-thursday-cf6f59f8?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "أسهم الذكاء الاصطناعي والرقائق الإلكترونية بحال ميكرون وبرودكوم ضيعات الأرباح ديالها بعد تراجع الحماس وتزايد المخاوف من الصين. هاد التراجع كيأثر مباشرة على قطاع أشباه الموصلات اللي كيقود السوق. الشي اللي كيعطي ضغط هبوطي على مؤشر التكنولوجيا ناسداك.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "91ad0bf8adb4e4140249e16c7417f1b7",
-  "time": "01:04",
-  "ts": 1795136650007,
-  "title": "Markets are sending troubling signals about the state of the economy",
-  "link": "https://www.marketwatch.com/story/markets-are-sending-troubling-signals-about-the-state-of-the-economy-8043f20e?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "كاينين إشارات مقلقة على الاقتصاد وبداية ظهور تداولات الركود (Recession trades) وخا بعض البيانات باقية مزيانة. هاد الخوف من التباطؤ الاقتصادي كيخلي السيولة تمشي للملاذات الآمنة وتخرج من الأسهم. هادشي كيدعم الذهب وكيضغط على عوائد السندات ومؤشرات الأسهم.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "GC",
-    "direction": "up",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "US10Y",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 3,
-    "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "1fd61fa7fb0c0fb6c702581f48d557db",
-  "time": "01:04",
-  "ts": 1795136649663,
-  "title": "Anthropic’s stock surges in its debut — and the rest of the market dives anyway",
-  "link": "https://www.marketwatch.com/story/anthropics-stock-surges-in-its-debut-and-the-rest-of-the-market-dives-anyway-19671218?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 5,
-  "summary": "وخا البداية القوية لأسهم Anthropic، الأسواق الأمريكية كتعيش أسوأ أسبوع بسباب مخاوف الركود والتعريفات الجمركية. هاد الانهيار الواسع فالمؤشرات كيزيد من قلق المستثمرين وكيخليهم يهربو من المخاطرة. هادشي كيطيح الأسهم بقوة وكيطلع الذهب ومؤشر الفولاتيليتي.",
-  "confidence": 90,
-  "impacts": [
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 5,
-    "duration": "weekly"
-   },
-   {
-    "asset": "GC",
-    "direction": "up",
-    "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "1b0d0e3397c42a0ab17a4ec40878b357",
-  "time": "01:04",
-  "ts": 1795136649663,
-  "title": "Intuit’s downbeat outlook deepens Wall Street’s anxiety about software companies",
-  "link": "https://www.marketwatch.com/story/intuits-downbeat-outlook-deepens-wall-streets-anxiety-about-software-companies-15b878e5?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 3,
-  "summary": "التوقعات المتشائمة ديال شركة Intuit عمقات قلق وول ستريت بخصوص مستقبل شركات البرمجيات والنمو. هاد التخوف كيدير ضغط بيعي على قطاع التكنولوجيا بصفة خاصة. الشي اللي كينعكس سلبياً على مؤشر ناسداك.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 3,
     "duration": "daily"
    }
   ]

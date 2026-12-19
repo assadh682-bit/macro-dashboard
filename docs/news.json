@@ -1,5 +1,69 @@
 [
  {
+  "id": "89048d7947b565e46fff2f6349313c8d",
+  "time": "14:28",
+  "ts": 1797690527276,
+  "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+  "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 3,
+  "summary": "التقرير كايناقش فرضية قوة الدولار بفضل طفرة الذكاء الاصطناعي وأشباه الموصلات، ولكن كيشير لوجود نقطة ضعف فهاد النظرية. التشكيك فاستدامة هاد المحرك كيعطي نظرة حذرة على قوة الدولار مستقبلاً.",
+  "confidence": 65,
+  "impacts": [
+   {
+    "asset": "DXY",
+    "direction": "neutral",
+    "strength": 2,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "neutral",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "322ee0455a6f17ee4d4f828e98ee141d",
+  "time": "14:28",
+  "ts": 1797690526729,
+  "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+  "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "التضخم المرتفع وارتفاع أسعار الفائدة كيشكلو ضغط كبير على النمو الاقتصادي وكيخلقو تخوفات فالسوق. هاد العوامل كتزيد من جاذبية عوائد السندات وكتضغط سلباً على مؤشرات الأسهم خصوصاً التكنولوجيا.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "932e4d6e56e78d8d57e3a2080e6d78ad",
   "time": "00:46",
   "ts": 1797468379422,
@@ -1127,58 +1191,6 @@
     "asset": "ES",
     "direction": "down",
     "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "31c3e83e818d9b2c0a925c53b2428b6f",
-  "time": "04:48",
-  "ts": 1795754916507,
-  "title": "China industrial profits growth surges to a 5-month high of 20.1% in October",
-  "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 3,
-  "summary": "الأرباح الصناعية فـ الشينوا طلعات بـ 20.1% بفضل قطاع التكنولوجيا والتصدير، وخا الاستهلاك الداخلي باقي ضعيف. هادشي كيعطي دفعة إيجابية لأسهم التكنولوجيا العالمية والطلب على المعادن الصناعية بحال الفضة. التأثير كيدعم شهية المخاطرة وكيعاون مؤشرات الأسهم.",
-  "confidence": 70,
-  "impacts": [
-   {
-    "asset": "SIL",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "NQ",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "62b30a54c7b457fc0476674558b7f836",
-  "time": "00:59",
-  "ts": 1795309149633,
-  "title": "‘Buyers are out for blood’: With home sales at a record low, buyers are calling the shots",
-  "link": "https://www.marketwatch.com/story/buyers-are-out-for-blood-as-housing-market-finally-hits-rock-bottom-fa5093a6?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 2,
-  "summary": "مبيعات المنازل فميريكان وصلات لمستويات منخفضة قياسية بسبب نسب الفائدة ديال الرهن العقاري اللي واصلة لـ 7%. هاد الضعف فسوق العقار كيبين باللي التشديد النقدي واصل مفعولو للاقتصاد، الشي اللي يقدر يضغط شوية على عوائد السندات والأسهم.",
-  "confidence": 65,
-  "impacts": [
-   {
-    "asset": "US10Y",
-    "direction": "down",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 1,
     "duration": "daily"
    }
   ]

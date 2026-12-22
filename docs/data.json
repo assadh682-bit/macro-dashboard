@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-21 14:00",
+ "updated": "2026-12-22 13:21",
  "auctions": [
-  {
-   "type": "Bill",
-   "term": "13-Week",
-   "date": "",
-   "amount": "95000000000"
-  },
-  {
-   "type": "Bill",
-   "term": "26-Week",
-   "date": "",
-   "amount": "82000000000"
-  },
   {
    "type": "Bill",
    "term": "52-Week",
@@ -70,6 +58,18 @@
   {
    "type": "Note",
    "term": "2-Year",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Bill",
+   "term": "26-Week",
+   "date": "",
+   "amount": ""
+  },
+  {
+   "type": "Note",
+   "term": "5-Year",
    "date": "",
    "amount": ""
   }

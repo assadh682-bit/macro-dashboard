@@ -1,5 +1,63 @@
 [
  {
+  "id": "a1c463fa9bb6da8eaad68f0b58a3df65",
+  "time": "02:48",
+  "ts": 1797907714256,
+  "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+  "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 3,
+  "summary": "سهم أنثروبيك نزل تحت سقف 2 تريليون دولار فأول نهار ليه فمؤشر ناسداك-100 بعد ضغوطات بيعية. هاد التراجع كيعكس تذبذب فتقييمات شركات الذكاء الاصطناعي الضخمة وكيأثر سلباً على مؤشرات الأسهم الأمريكية.",
+  "confidence": 80,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 2,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
+  "id": "10b0760b8785bb2b54e93448a438bb78",
+  "time": "02:48",
+  "ts": 1797907713754,
+  "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+  "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 4,
+  "summary": "واشنطن وافقت على قيود جديدة على تصدير رقائق الذكاء الاصطناعي، الشي لي غادي يضر مبيعات شركات التكنولوجيا الكبرى بحال نفيديا. هاد الخطوة كتصعد التوتر التجاري مع الشركاء الأجانب وكتضغط بشكل سلبي على قطاع التك والأسهم.",
+  "confidence": 85,
+  "impacts": [
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 4,
+    "duration": "daily"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "5c0188dc1223ac991cb9d5dc2748408b",
   "time": "16:53",
   "ts": 1797785627418,
@@ -1137,52 +1195,6 @@
    },
    {
     "asset": "GC",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "3dbe2aa2f30a84ff1d6d2f36eaee5578",
-  "time": "04:48",
-  "ts": 1795754916887,
-  "title": "Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China",
-  "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 3,
-  "summary": "تراجع وزير الخزانة على الموقف الصارم ضد إنفيديا كيخفف من مخاوف القيود التجارية على قطاع أشباه الموصلات. هاد التهدئة كتعطي ارتياح لأسهم التكنولوجيا والناسداك بحكم الثقل الكبير لقطاع الرقائق.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "up",
-    "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "2d7f5ef9d0d91c7acd07ad27b70467e2",
-  "time": "04:48",
-  "ts": 1795754916887,
-  "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-  "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 3,
-  "summary": "ثقة المستهلك الأمريكي قفزات لـ 103.3 واخا باقي تخوف من التضخم. تحسن التفاؤل كيدعم عادةً إنفاق الأفراد والشركات، الشي اللي كيعطي دفعة إيجابية خفيفة لمؤشرات الأسهم الأمريكية.",
-  "confidence": 75,
-  "impacts": [
-   {
-    "asset": "ES",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   },
-   {
-    "asset": "NQ",
     "direction": "up",
     "strength": 2,
     "duration": "daily"

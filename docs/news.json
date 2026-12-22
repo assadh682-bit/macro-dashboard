@@ -1,5 +1,31 @@
 [
  {
+  "id": "ad66643ac2bcfa82d39b2fadeb7f20aa",
+  "time": "22:18",
+  "ts": 1797977905846,
+  "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+  "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 4,
+  "summary": "عوائد السندات فالشينوا وصلات لمستويات منخفضة قياسية بسبب تفضيل الأسر للادخار وعزوف الشركات على الاستثمار، وهادشي كيشبه سيناريو الركود الياباني. تباطؤ الاقتصاد الصيني كيزيد من مخاوف النمو العالمي وكيدعم الملاذات الآمنة بحال الذهب وكيضغط على عوائد السندات.",
+  "confidence": 75,
+  "impacts": [
+   {
+    "asset": "GC",
+    "direction": "up",
+    "strength": 3,
+    "duration": "weekly"
+   },
+   {
+    "asset": "US10Y",
+    "direction": "down",
+    "strength": 2,
+    "duration": "weekly"
+   }
+  ]
+ },
+ {
   "id": "a1c463fa9bb6da8eaad68f0b58a3df65",
   "time": "02:48",
   "ts": 1797907714256,
@@ -1163,38 +1189,6 @@
    },
    {
     "asset": "VIX",
-    "direction": "up",
-    "strength": 2,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "b8f343e3e261212e70ea75c6cc4542f7",
-  "time": "18:16",
-  "ts": 1796408160645,
-  "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-  "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-  "source": "MarketWatch.com - Top Stories",
-  "relevant": true,
-  "importance": 4,
-  "summary": "عوائد سندات الخزينة الأمريكية تراجعات مع تفاعل السوق مع بيانات الوظائف الضعيفة وموجة البيع السابقة. انخفاض العوائد كيدفع الدولار للهبوط وكيقدم دعم للملاذات الآمنة بحال الذهب.",
-  "confidence": 85,
-  "impacts": [
-   {
-    "asset": "US10Y",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "DXY",
-    "direction": "down",
-    "strength": 3,
-    "duration": "daily"
-   },
-   {
-    "asset": "GC",
     "direction": "up",
     "strength": 2,
     "duration": "daily"

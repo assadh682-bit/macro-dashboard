@@ -1,5 +1,55 @@
 [
  {
+  "id": "6a9ded06de65bd49a5e0489cacb88e98",
+  "time": "22:07",
+  "ts": 1798150045297,
+  "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+  "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "source": "Economy",
+  "relevant": true,
+  "importance": 5,
+  "summary": "مؤشر التضخم الأساسي المفضل عند الفيدرالي سجل تسارع لأعلى مستوى فـ 3 سنين، وهادشي كيعني استمرار الضغوط التضخمية وصعوبة خفض الفائدة قريباً. هاد المعطى كيدعم ارتفاع عوائد السندات والدولار، وكيضغط سلباً على الأسهم والذهب.",
+  "confidence": 90,
+  "impacts": [
+   {
+    "asset": "US10Y",
+    "direction": "up",
+    "strength": 4,
+    "duration": "weekly"
+   },
+   {
+    "asset": "DXY",
+    "direction": "up",
+    "strength": 4,
+    "duration": "weekly"
+   },
+   {
+    "asset": "ES",
+    "direction": "down",
+    "strength": 4,
+    "duration": "daily"
+   },
+   {
+    "asset": "NQ",
+    "direction": "down",
+    "strength": 4,
+    "duration": "daily"
+   },
+   {
+    "asset": "GC",
+    "direction": "down",
+    "strength": 3,
+    "duration": "daily"
+   },
+   {
+    "asset": "VIX",
+    "direction": "up",
+    "strength": 3,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "ad66643ac2bcfa82d39b2fadeb7f20aa",
   "time": "22:18",
   "ts": 1797977905846,
@@ -1159,38 +1209,6 @@
     "asset": "VIX",
     "direction": "up",
     "strength": 3,
-    "duration": "daily"
-   }
-  ]
- },
- {
-  "id": "69e893280443a1f19e26bea292623ef6",
-  "time": "18:16",
-  "ts": 1796408161295,
-  "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-  "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 3,
-  "summary": "منظمة OECD حذرات من هشاشة الاقتصاد العالمي ومخاطر تراجع قطاع التكنولوجيا والذكاء الاصطناعي. هاد التحذيرات كتزيد من مشاعر الحذر فالسوق وكتضغط على مؤشرات الأسهم خصوصاً التكنولوجية.",
-  "confidence": 80,
-  "impacts": [
-   {
-    "asset": "NQ",
-    "direction": "down",
-    "strength": 2,
-    "duration": "weekly"
-   },
-   {
-    "asset": "ES",
-    "direction": "down",
-    "strength": 2,
-    "duration": "weekly"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 2,
     "duration": "daily"
    }
   ]

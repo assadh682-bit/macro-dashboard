@@ -1,5 +1,37 @@
 [
  {
+  "id": "79e4a03b5686365d94ece72738c67aad",
+  "time": "19:57",
+  "ts": 1798315031553,
+  "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+  "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+  "source": "MarketWatch.com - Top Stories",
+  "relevant": true,
+  "importance": 2,
+  "summary": "المسؤولين الكبار فـ الشركات كيشريو الأسهم بتفاؤل ملحوظ، الشي اللي كيتعتبر إشارة إيجابية للمستثمرين بلي كاين أمل فـ استمرار الصعود. هاد المعنويات الإيجابية تقدر تدعم مؤشرات الأسهم الأمريكية وتهبط من الخوف فـ السوق.",
+  "confidence": 65,
+  "impacts": [
+   {
+    "asset": "ES",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "NQ",
+    "direction": "up",
+    "strength": 2,
+    "duration": "daily"
+   },
+   {
+    "asset": "VIX",
+    "direction": "down",
+    "strength": 1,
+    "duration": "daily"
+   }
+  ]
+ },
+ {
   "id": "6a9ded06de65bd49a5e0489cacb88e98",
   "time": "22:07",
   "ts": 1798150045297,
@@ -1172,44 +1204,6 @@
     "direction": "up",
     "strength": 2,
     "duration": "weekly"
-   }
-  ]
- },
- {
-  "id": "b5e9473b636b3a817d606a7cfa3098bb",
-  "time": "18:16",
-  "ts": 1796408161295,
-  "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-  "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-  "source": "Economy",
-  "relevant": true,
-  "importance": 5,
-  "summary": "تقرير الوظائف الأمريكي جا صدمة بتراجع غير متوقع، الشي اللي كيبين تباطؤ حاد فسوق الشغل. هاد النتيجة كتزيد احتمالية تسريع خفض الفائدة من الفيدرالي، الشي اللي كيهبط الدولار والعوائد وكيطلع الذهب بقوة.",
-  "confidence": 90,
-  "impacts": [
-   {
-    "asset": "DXY",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "US10Y",
-    "direction": "down",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "GC",
-    "direction": "up",
-    "strength": 4,
-    "duration": "weekly"
-   },
-   {
-    "asset": "VIX",
-    "direction": "up",
-    "strength": 3,
-    "duration": "daily"
    }
   ]
  }

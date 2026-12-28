@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 01:25",
+ "updated": "2026-12-28 15:24",
  "auctions": [
   {
    "type": "Bill",
@@ -92,16 +92,10 @@
  },
  "calendar": [
   {
-   "ts": 1798032600000,
-   "title": "Core PCE Price Index m/m",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "ts": 1798032600000,
-   "title": "Final GDP q/q",
-   "forecast": "4.3%",
-   "previous": "4.3%"
+   "ts": 1798657200000,
+   "title": "FOMC Meeting Minutes",
+   "forecast": "",
+   "previous": ""
   }
  ]
 }

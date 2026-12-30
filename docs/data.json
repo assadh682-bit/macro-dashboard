@@ -1,35 +1,23 @@
 {
- "updated": "2026-12-29 14:25",
+ "updated": "2026-12-30 13:32",
  "auctions": [
-  {
-   "type": "Bill",
-   "term": "6-Week",
-   "date": "",
-   "amount": "90000000000"
-  },
-  {
-   "type": "Note",
-   "term": "7-Year",
-   "date": "",
-   "amount": "44000000000"
-  },
   {
    "type": "Bill",
    "term": "17-Week",
    "date": "",
-   "amount": ""
+   "amount": "75000000000"
   },
   {
    "type": "Bill",
    "term": "4-Week",
    "date": "",
-   "amount": ""
+   "amount": "90000000000"
   },
   {
    "type": "Bill",
    "term": "8-Week",
    "date": "",
-   "amount": ""
+   "amount": "95000000000"
   },
   {
    "type": "Bill",

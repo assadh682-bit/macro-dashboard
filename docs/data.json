@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-30 13:32",
+ "updated": "2026-12-31 13:48",
  "auctions": [
-  {
-   "type": "Bill",
-   "term": "17-Week",
-   "date": "",
-   "amount": "75000000000"
-  },
   {
    "type": "Bill",
    "term": "4-Week",
@@ -40,18 +34,18 @@
  ],
  "cot": {
   "GC": {
-   "date": "2026-12-21",
-   "long": 129294,
-   "short": 23643,
-   "net": 105651,
-   "change": -1259
+   "date": "2026-12-28",
+   "long": 127759,
+   "short": 23286,
+   "net": 104473,
+   "change": -1178
   },
   "SIL": {
-   "date": "2026-12-21",
-   "long": 14805,
-   "short": 17902,
-   "net": -3097,
-   "change": 162
+   "date": "2026-12-28",
+   "long": 15471,
+   "short": 19298,
+   "net": -3827,
+   "change": -730
   }
  },
  "calendar": [
